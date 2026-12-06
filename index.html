@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduNexa AI — Personalized Learning Gap Detection Platform</title>
+  <meta
+    name="description"
+    content="EduNexa AI identifies individual students' foundational learning gaps and generates personalized recovery plans. AI for Social Impact & Sustainability — Quality Education for All."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       LANDING PAGE VIEW
+       ========================================================= -->
+  <div id="landing-view" class="view-root">
+    <header class="landing-nav">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" id="brand-home-link">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L2 8.5L12 14L22 8.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M6 11V16.5C6 18.5 8.7 20 12 20C15.3 20 18 18.5 18 16.5V11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">EduNexa <span class="brand-accent">AI</span></span>
+        </a>
+
+        <button class="mobile-nav-toggle" id="landing-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="landing-nav-links">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#features" class="nav-link">Features</a>
+          <button type="button" class="nav-link nav-btn-link" id="nav-institution-btn">Institution View</button>
+          <button type="button" class="btn btn-outline btn-sm" id="nav-login-btn">Login</button>
+          <button type="button" class="btn btn-primary btn-sm" id="nav-get-started-btn">Get Started</button>
+        </nav>
+      </div>
+    </header>
+
+    <div class="landing-main">
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="sdg-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              AI for Social Impact &amp; Sustainability • Quality Education for All
+            </div>
+            <h1>Find the <span class="gradient-text">exact concepts</span> holding every student back.</h1>
+            <p class="hero-subtitle">
+              Traditional tests only give a single score, hiding which foundational ideas a learner actually missed.
+              <strong>EduNexa AI</strong> runs rapid concept-level diagnostics, pinpoints Critical and Needs-Improvement
+              foundations, and builds a personalized recovery plan in seconds.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="hero-get-started-btn">
+                Get Started — Launch Student Portal
+              </button>
+              <button type="button" class="btn btn-secondary btn-lg" id="hero-demo-quiz-btn">
+                Try Diagnostic Assessment
+              </button>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <strong>4 Core Subjects</strong>
+                <span>Math, Physics, Networking, AI</span>
+              </div>
+              <div class="hero-stat">
+                <strong>16 Fundamental Concepts</strong>
+                <span>Granular root-cause detection</span>
+              </div>
+              <div class="hero-stat">
+                <strong>100% Explainable</strong>
+                <span>Rule-based AI-inspired engine</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive SaaS Preview Card -->
+          <div class="hero-preview-card" aria-label="Sample Learning Gap Diagnostic Preview">
+            <div class="preview-header">
+              <div>
+                <span class="preview-eyebrow">Live Diagnostic Snapshot</span>
+                <h3>Aarav Sharma • Mathematics</h3>
+              </div>
+              <span class="badge badge-blue">Score: 63%</span>
+            </div>
+            <div class="preview-concept-list">
+              <div class="preview-concept-item">
+                <div class="concept-row">
+                  <span>Geometry &amp; Mensuration</span>
+                  <span class="status-pill status-strong">Strong • 100%</span>
+                </div>
+                <div class="mini-bar"><div class="mini-fill fill-strong" style="width: 100%"></div></div>
+              </div>
+              <div class="preview-concept-item">
+                <div class="concept-row">
+                  <span>Linear Equations &amp; Algebra</span>
+                  <span class="status-pill status-strong">Strong • 100%</span>
+                </div>
+                <div class="mini-bar"><div class="mini-fill fill-strong" style="width: 100%"></div></div>
+              </div>
+              <div class="preview-concept-item">
+                <div class="concept-row">
+                  <span>Probability &amp; Statistics</span>
+                  <span class="status-pill status-improve">Needs Improvement • 50%</span>
+                </div>
+                <div class="mini-bar"><div class="mini-fill fill-improve" style="width: 50%"></div></div>
+              </div>
+              <div class="preview-concept-item">
+                <div class="concept-row">
+                  <span>Fractions, Ratios &amp; Proportions</span>
+                  <span class="status-pill status-critical">Critical Gap • 0%</span>
+                </div>
+                <div class="mini-bar"><div class="mini-fill fill-critical" style="width: 12%"></div></div>
+              </div>
+            </div>
+            <div class="preview-footer-box">
+              <span class="ai-spark">✦ Recommended Priority #1:</span>
+              <p>Revise <strong>Fractions &amp; Proportions</strong> first — it is a prerequisite for Probability &amp; Statistics.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem & About Section -->
+      <section id="about" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-tag">About EduNexa AI</span>
+            <h2>Bridging Learning Gaps for Equitable Education (UN SDG 4)</h2>
+            <p>
+              Millions of students fall behind not because they lack ability, but because an early foundational gap goes
+              undetected. EduNexa AI makes personalized academic diagnostics accessible on any browser without expensive hardware or paid APIs.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <article class="info-card problem-card">
+              <div class="icon-chip chip-red">!</div>
+              <h3>The Problem</h3>
+              <p>
+                Standard quizzes output a flat percentage like "62%". Neither the student nor the teacher knows whether the
+                issue is core arithmetic, problem setup, or an advanced topic — leading to wasted study time and widening gaps.
+              </p>
+            </article>
+            <article class="info-card solution-card">
+              <div class="icon-chip chip-blue">✓</div>
+              <h3>Our Solution</h3>
+              <p>
+                EduNexa AI maps every diagnostic question to a specific fundamental concept and prerequisite tier, pinpointing
+                exact weak concepts and generating a prioritized study &amp; practice plan automatically.
+              </p>
+            </article>
+            <article class="info-card engine-card">
+              <div class="icon-chip chip-purple">⚙</div>
+              <h3>Transparent Prototype Engine</h3>
+              <p>
+                For clear academic explainability, this hackathon MVP uses a <strong>rule-based AI-inspired diagnostic engine</strong>
+                (weighted concept accuracy + foundational prerequisite scoring) rather than a black-box ML model.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-tag">Platform Capabilities</span>
+            <h2>Everything Needed for Concept Mastery</h2>
+            <p>Designed for students, teachers, and institutions with a clean, distraction-free workflow.</p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon">🎯</div>
+              <h3>Diagnostic Assessments</h3>
+              <p>Short, concept-tagged quizzes across Mathematics, Physics, Computer Networking, and AI Concepts.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">🧠</div>
+              <h3>Learning Gap Detection</h3>
+              <p>Categorizes every fundamental concept into Strong, Needs Improvement, or Critical with root-cause priority.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">📚</div>
+              <h3>Personalized Study Plan</h3>
+              <p>Recommends focused revision topics, micro-lessons, and interactive practice questions tailored to gaps.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">📈</div>
+              <h3>Progress Tracking</h3>
+              <p>Visualizes baseline vs. current scores, improvement percentage, and completed recovery activities.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">🏫</div>
+              <h3>Institution Analytics</h3>
+              <p>Gives educators a cohort-wide view of common learning gaps and students needing academic support.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">💾</div>
+              <h3>Offline-Ready Persistence</h3>
+              <p>Runs locally in any modern browser and saves student progress directly in <code>localStorage</code>.</p>
+            </article>
+          </div>
+
+          <div class="cta-banner">
+            <div>
+              <h3>Ready to test the full diagnostic journey?</h3>
+              <p>Explore the pre-loaded demo student or take a fresh assessment in under a minute.</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-lg" id="cta-get-started-btn">Open EduNexa Dashboard →</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="landing-footer">
+      <div class="container footer-inner">
+        <p><strong>EduNexa AI</strong> — Prototype built for AI for Social Impact &amp; Sustainability (Quality Education for All).</p>
+        <p class="footer-note">Runs 100% locally with HTML5, CSS3 &amp; Vanilla JS • No external APIs required.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       LOGIN / PROFILE MODAL
+       ========================================================= -->
+  <div id="login-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="login-modal-title">Sign In to EduNexa AI</h2>
+          <p>Choose a demo account or create a local student profile.</p>
+        </div>
+        <button type="button" class="icon-close-btn" id="close-login-modal" aria-label="Close modal">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="quick-role-grid">
+          <button type="button" class="role-card active-role" id="login-demo-student-btn">
+            <span class="role-badge">Recommended Demo</span>
+            <strong>Aarav Sharma (Student)</strong>
+            <span>Grade 11 STEM • Has Strong, Moderate &amp; Critical gaps pre-loaded</span>
+          </button>
+          <button type="button" class="role-card" id="login-admin-btn">
+            <span class="role-badge role-badge-purple">Educator View</span>
+            <strong>Institution Admin</strong>
+            <span>Inspect cohort analytics, common gaps &amp; at-risk learners</span>
+          </button>
+        </div>
+
+        <div class="divider-label"><span>Or start as a new student</span></div>
+
+        <form id="custom-student-form" class="custom-login-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="student-name-input">Student Full Name</label>
+              <input type="text" id="student-name-input" placeholder="e.g., Priya Nair" required />
+            </div>
+            <div class="form-group">
+              <label for="student-grade-input">Grade / Program</label>
+              <input type="text" id="student-grade-input" placeholder="e.g., Grade 10 / B.Tech CSE" value="Grade 11 • STEM" required />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Create Profile &amp; Enter Dashboard</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       APPLICATION SHELL (STUDENT + INSTITUTION VIEWS)
+       ========================================================= -->
+  <div id="app-shell" class="app-shell hidden">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="app-sidebar" aria-label="Main Navigation">
+      <div class="sidebar-top">
+        <a href="#home" class="brand sidebar-brand" id="sidebar-landing-btn">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+              <path d="M12 3L2 8.5L12 14L22 8.5L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M6 11V16.5C6 18.5 8.7 20 12 20C15.3 20 18 18.5 18 16.5V11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">EduNexa <span class="brand-accent">AI</span></span>
+        </a>
+        <button type="button" class="sidebar-close-btn" id="sidebar-close-btn" aria-label="Close sidebar">✕</button>
+      </div>
+
+      <div class="sidebar-profile-box">
+        <div class="avatar-circle" id="sidebar-avatar">AS</div>
+        <div class="profile-meta">
+          <strong id="sidebar-student-name">Aarav Sharma</strong>
+          <span id="sidebar-student-grade">Grade 11 • STEM</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <span class="nav-section-label">Student Workspace</span>
+        <button type="button" class="sidebar-link active" data-tab="dashboard">
+          <span class="nav-ico">📊</span> Dashboard
+        </button>
+        <button type="button" class="sidebar-link" data-tab="assessment">
+          <span class="nav-ico">📝</span> Diagnostic Assessment
+        </button>
+        <button type="button" class="sidebar-link" data-tab="gaps">
+          <span class="nav-ico">🧠</span> Gap Analysis &amp; Plan
+        </button>
+        <button type="button" class="sidebar-link" data-tab="progress">
+          <span class="nav-ico">📈</span> Progress Tracking
+        </button>
+
+        <span class="nav-section-label">Educator &amp; Admin</span>
+        <button type="button" class="sidebar-link" data-tab="institution">
+          <span class="nav-ico">🏫</span> Institution View
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="btn btn-outline btn-sm btn-block" id="switch-profile-btn">Switch User / Login</button>
+        <button type="button" class="btn btn-ghost btn-sm btn-block" id="reset-demo-btn">↺ Reset Demo Data</button>
+        <button type="button" class="btn btn-ghost btn-sm btn-block" id="back-to-home-btn">← Landing Page</button>
+      </div>
+    </aside>
+
+    <div class="sidebar-overlay hidden" id="sidebar-overlay"></div>
+
+    <!-- Main Content Area -->
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="hamburger-btn" id="mobile-sidebar-btn" aria-label="Open menu">☰</button>
+          <div>
+            <h1 class="page-title" id="topbar-title">Student Learning Dashboard</h1>
+            <p class="page-subtitle" id="topbar-subtitle">Track mastery, detect foundational gaps, and follow your study plan.</p>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="prototype-badge" title="Rule-based prototype engine">Prototype AI Engine</span>
+          <button type="button" class="btn btn-primary btn-sm" id="topbar-take-quiz-btn">+ Take Assessment</button>
+        </div>
+      </header>
+
+      <main class="app-content">
+        <!-- TAB 1: STUDENT DASHBOARD -->
+        <section id="tab-dashboard" class="tab-panel">
+          <div class="kpi-grid" id="student-kpi-grid"></div>
+
+          <div class="dashboard-two-col">
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Identified Learning Gaps</h2>
+                  <p>Prioritized by foundational impact across your latest diagnostics</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-goto-tab="gaps">Full Gap Report →</button>
+              </div>
+              <div id="dashboard-gaps-list" class="stack-list"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Recommended Next Activities</h2>
+                  <p>Targeted recovery tasks to boost your weakest foundations</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-goto-tab="progress">All Activities →</button>
+              </div>
+              <div id="dashboard-recommendations-list" class="stack-list"></div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-header">
+              <div>
+                <h2>Subject Diagnostic Readiness</h2>
+                <p>Select any subject to launch a diagnostic assessment or view latest concept scores</p>
+              </div>
+            </div>
+            <div id="dashboard-subjects-grid" class="subject-mini-grid"></div>
+          </div>
+        </section>
+
+        <!-- TAB 2: DIAGNOSTIC ASSESSMENT -->
+        <section id="tab-assessment" class="tab-panel hidden">
+          <!-- Subject Selection Stage -->
+          <div id="assessment-select-stage">
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Choose a Subject for Diagnostic Assessment</h2>
+                  <p>Each assessment includes 8 concept-tagged questions across 4 fundamental topics.</p>
+                </div>
+              </div>
+              <div id="subject-cards-container" class="subjects-grid"></div>
+            </div>
+          </div>
+
+          <!-- Active Quiz Stage -->
+          <div id="assessment-quiz-stage" class="hidden">
+            <div class="panel-card quiz-shell">
+              <div class="quiz-header">
+                <div>
+                  <span class="badge badge-purple" id="quiz-subject-badge">Mathematics</span>
+                  <h2 id="quiz-title">Mathematics Diagnostic Assessment</h2>
+                  <p id="quiz-concept-tag">Testing concept: Linear Equations &amp; Algebra</p>
+                </div>
+                <div class="quiz-header-actions">
+                  <button type="button" class="btn btn-ghost btn-sm" id="quiz-exit-btn">← Change Subject</button>
+                </div>
+              </div>
+
+              <div class="quiz-progress-wrap">
+                <div class="quiz-progress-meta">
+                  <span id="quiz-progress-text">Question 1 of 8</span>
+                  <span id="quiz-answered-count">0 / 8 answered</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="quiz-progress-bar" style="width: 12.5%"></div>
+                </div>
+                <div class="question-dots" id="question-dots"></div>
+              </div>
+
+              <div class="question-box">
+                <h3 id="question-prompt">Loading question...</h3>
+                <div id="question-options" class="options-list"></div>
+              </div>
+
+              <div class="quiz-footer">
+                <button type="button" class="btn btn-secondary" id="prev-question-btn">← Previous</button>
+                <div class="quiz-footer-right">
+                  <button type="button" class="btn btn-secondary" id="next-question-btn">Next →</button>
+                  <button type="button" class="btn btn-primary" id="submit-quiz-btn">Submit &amp; Analyze Gaps</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: AI-BASED LEARNING GAP ANALYSIS & PERSONALIZED RECOMMENDATIONS -->
+        <section id="tab-gaps" class="tab-panel hidden">
+          <div class="prototype-notice">
+            <div class="notice-icon">✦</div>
+            <div>
+              <strong>Transparent AI-Inspired Analysis Engine (Prototype)</strong>
+              <p>
+                This analysis is produced by a deterministic, rule-based educational diagnostic engine—not a trained
+                machine learning model. It evaluates concept accuracy and weighs foundational prerequisites to prioritize
+                what a student should master first.
+              </p>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-header wrap-header">
+              <div>
+                <h2>Diagnostic Gap Analysis</h2>
+                <p id="gap-report-subtitle">Showing concept breakdown for your selected subject assessment</p>
+              </div>
+              <div class="filter-controls">
+                <label for="gap-subject-filter" class="sr-only">Filter by subject</label>
+                <select id="gap-subject-filter" class="select-input"></select>
+                <button type="button" class="btn btn-primary btn-sm" id="retake-subject-btn">Retake Assessment</button>
+              </div>
+            </div>
+
+            <div id="gap-summary-banner" class="gap-summary-banner"></div>
+            <div id="gap-concepts-grid" class="concepts-grid"></div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-header">
+              <div>
+                <h2>Personalized Recovery Plan &amp; Practice</h2>
+                <p>Prioritized from most foundational Critical gaps to Moderate improvements</p>
+              </div>
+            </div>
+            <div id="personalized-plan-list" class="plan-list"></div>
+          </div>
+        </section>
+
+        <!-- TAB 4: PROGRESS TRACKING -->
+        <section id="tab-progress" class="tab-panel hidden">
+          <div class="kpi-grid" id="progress-kpi-grid"></div>
+
+          <div class="dashboard-two-col">
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Assessment Score Trajectory</h2>
+                  <p>Baseline vs. recent performance across completed diagnostics</p>
+                </div>
+              </div>
+              <div id="score-trend-chart" class="chart-container"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Subject Mastery Overview</h2>
+                  <p>Latest concept-weighted proficiency per subject</p>
+                </div>
+              </div>
+              <div id="subject-mastery-chart" class="mastery-bars"></div>
+            </div>
+          </div>
+
+          <div class="dashboard-two-col">
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Learning Activities Checklist</h2>
+                  <p>Complete recommended activities to raise your overall progress</p>
+                </div>
+                <span class="badge badge-blue" id="activities-progress-badge">0 / 0 done</span>
+              </div>
+              <div id="activities-checklist" class="stack-list"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Assessment History</h2>
+                  <p>All diagnostic attempts saved locally in your browser</p>
+                </div>
+              </div>
+              <div id="assessment-history-list" class="stack-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 5: ADMIN / INSTITUTION VIEW -->
+        <section id="tab-institution" class="tab-panel hidden">
+          <div class="kpi-grid" id="institution-kpi-grid"></div>
+
+          <div class="dashboard-two-col">
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Most Common Institution Learning Gaps</h2>
+                  <p>Percentage of cohort showing Critical or Needs Improvement status</p>
+                </div>
+              </div>
+              <div id="institution-common-gaps" class="mastery-bars"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <div>
+                  <h2>Subject-Wise Cohort Performance</h2>
+                  <p>Average diagnostic score and primary bottleneck per subject</p>
+                </div>
+              </div>
+              <div id="institution-subject-performance" class="stack-list"></div>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-header wrap-header">
+              <div>
+                <h2>Students Requiring Additional Academic Support</h2>
+                <p>Prioritized intervention list combining institution cohort and active student</p>
+              </div>
+              <div class="filter-controls">
+                <input type="search" id="institution-search-input" class="text-input" placeholder="Search student or concept..." />
+                <select id="institution-status-filter" class="select-input">
+                  <option value="all">All Priority Levels</option>
+                  <option value="Critical">Critical Only</option>
+                  <option value="Needs Improvement">Needs Improvement</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Student</th>
+                    <th>Subject</th>
+                    <th>Latest Score</th>
+                    <th>Primary Weak Concept</th>
+                    <th>Status</th>
+                    <th>Recommended Action</th>
+                  </tr>
+                </thead>
+                <tbody id="institution-support-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
